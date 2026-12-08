@@ -5,10 +5,6 @@
 </p>
 
 
-<p align="center">
-  
-  ![badge](https://img.shields.io/badge/STAR TO SUPPORT-FCA311?style=for-the-badge)
-</p>
 
 <p align="center">
   <a href="https://hzwbl.com/s/file">
