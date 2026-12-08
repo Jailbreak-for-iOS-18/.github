@@ -90,15 +90,7 @@ jailbreak for ios 18, ios 18 jailbreak tweaks, jailbreak ios 18 tools, ios 18 ro
 
 ## 🏷️ Topics
 
-![topic](https://img.shields.io/badge/ios-30363D?style=flat-square)
-![topic](https://img.shields.io/badge/jailbreak-30363D?style=flat-square)
-![topic](https://img.shields.io/badge/tweaks-30363D?style=flat-square)
-![topic](https://img.shields.io/badge/iphone-30363D?style=flat-square)
-![topic](https://img.shields.io/badge/sideload-30363D?style=flat-square)
-![topic](https://img.shields.io/badge/rootless-30363D?style=flat-square)
-![topic](https://img.shields.io/badge/package-manager-30363D?style=flat-square)
-![topic](https://img.shields.io/badge/cydia-30363D?style=flat-square)
-![topic](https://img.shields.io/badge/ios-18-30363D?style=flat-square)
+
 ![topic](https://img.shields.io/badge/free-30363D?style=flat-square)
 
 ---
