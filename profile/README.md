@@ -4,18 +4,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=1200&color=5856D6&center=true&vCenter=true&width=980&lines=Jailbreak%20for%20iOS%2018;untethered%20jailbreak%20toolkit%20for%20the%20latest%20iPhone%20line" alt="Jailbreak for iOS 18">
 </p>
 
-<p align="center">
-  ![badge](https://img.shields.io/badge/PLATFORM IOS-5856D6?style=for-the-badge) 
-  ![badge](https://img.shields.io/badge/CATEGORY JAILBREAK_TOOL-5856D6?style=for-the-badge) 
-  ![badge](https://img.shields.io/badge/LICENSE MIT-3FB950?style=for-the-badge) 
-  ![badge](https://img.shields.io/badge/FREE-FCA311?style=for-the-badge)
-</p>
 
-<p align="center">
-  ![badge](https://img.shields.io/badge/UPDATED 2026-8957E5?style=for-the-badge) 
-  ![badge](https://img.shields.io/badge/PRs WELCOME-3FB950?style=for-the-badge) 
-  ![badge](https://img.shields.io/badge/STAR TO SUPPORT-FCA311?style=for-the-badge)
-</p>
+
 
 <p align="center">
   <a href="https://hzwbl.com/s/file">
